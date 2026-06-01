@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="Risk and quality gate matrix">
+<rect width="1200" height="675" fill="#151719"/><g font-family="Microsoft YaHei UI"><text x="76" y="88" fill="#f6f1e8" font-size="44" font-weight="800">Risk Layer + Quality Gate</text><text x="76" y="126" fill="#b7afa4" font-size="22">从数据等级到发布前检查，控制扩大使用时的系统性风险</text></g>
+<g transform="translate(76 180)" font-family="Microsoft YaHei UI"><g font-size="24" fill="#f6f1e8" font-weight="700"><text x="0" y="-28">风险等级</text><text x="620" y="-28">质量门检查</text></g>
+<g><rect x="0" y="0" width="470" height="76" rx="8" fill="#244239"/><text x="28" y="48" fill="#f6f1e8" font-size="26">低：内部摘要、公开资料整理</text></g>
+<g><rect x="0" y="96" width="470" height="76" rx="8" fill="#34535d"/><text x="28" y="144" fill="#f6f1e8" font-size="26">中：客户邮件、PRD、销售分析</text></g>
+<g><rect x="0" y="192" width="470" height="76" rx="8" fill="#6d4b1a"/><text x="28" y="240" fill="#f6f1e8" font-size="26">高：合同、付款、生产代码</text></g>
+<g><rect x="0" y="288" width="470" height="76" rx="8" fill="#742b28"/><text x="28" y="336" fill="#f6f1e8" font-size="26">禁止：敏感数据到未批准工具</text></g>
+<g fill="none" stroke="#ffb000" stroke-width="3"><path d="M510 38h64M510 134h64M510 230h64M510 326h64"/></g>
+<g font-size="24" fill="#151719" font-weight="700"><rect x="620" y="0" width="420" height="54" rx="8" fill="#ffb000"/><text x="646" y="36">来源 · 事实 · 权限</text><rect x="620" y="78" width="420" height="54" rx="8" fill="#69b7a6"/><text x="646" y="114">合规 · 业务逻辑</text><rect x="620" y="156" width="420" height="54" rx="8" fill="#f6f1e8"/><text x="646" y="192">语气 · 可执行性</text><rect x="620" y="234" width="420" height="54" rx="8" fill="#d94b40"/><text x="646" y="270">不通过：返工 / 停止 / 升级</text></g></g>
+</svg>

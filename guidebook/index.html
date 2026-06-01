@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Guanyu OS - AI Native Company Guidebook">
+  <title>Guanyu OS - AI Native Company Guidebook</title>
+  <link rel="icon" href="../shared/assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="../shared/assets/hero-ai-os.webp" as="image">
+  <link rel="stylesheet" href="../shared/base.css">
+  <link rel="stylesheet" href="theme.css">
+  <link rel="stylesheet" href="../shared/v01-v10-apple.css">
+  <link rel="stylesheet" href="publish.css">
+</head>
+<body data-version="v01" class="appearance-light text-large guidebook-page">
+  <div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+  <header class="site-header">
+    <nav class="nav" aria-label="页面导航">
+      <a class="brand" href="../index.html"><span class="brand-mark"></span>Guanyu OS - AI Native Operating System</a>
+      <div class="nav-links">
+        <a href="../index.html#core-shift">What is AI Native Company</a>
+        <a class="active" href="#top">Guidebook</a>
+      </div>
+    </nav>
+  </header>
+
+  <section class="hero" id="top">
+    <picture class="hero-visual">
+      <source srcset="../shared/assets/hero-ai-os.webp" type="image/webp">
+      <img src="../shared/assets/hero-ai-os.png" alt="AI native company operating system visual">
+    </picture>
+    <div class="hero-content">
+      <p class="hero-kicker" id="heroKicker">Guanyu OS - AI Native Operating System</p>
+      <h1 class="hero-title" id="heroTitle">AI Native Company Guidebook v1.1</h1>
+      <p class="hero-subtitle" id="heroSubtitle">公司知识库与内部培训材料</p>
+      <div class="meta-line" id="heroMeta"></div>
+    </div>
+  </section>
+
+  <div class="search-dock">
+    <div class="search-panel">
+      <input class="search-input" id="searchInput" type="search" autocomplete="off" placeholder="搜索关键词" aria-label="搜索关键词">
+      <label class="filter-toggle"><input id="filterMatches" type="checkbox">只看命中</label>
+      <button class="action-btn" id="clearSearch" type="button">清空</button>
+      <div class="search-status" id="searchStatus" aria-live="polite">全文可查</div>
+    </div>
+  </div>
+
+  <div class="asset-strip" id="visualAssets"></div>
+
+  <main class="layout">
+    <aside class="toc-panel">
+      <p class="panel-title">目录</p>
+      <ol class="toc-list" id="tocList"></ol>
+    </aside>
+    <article class="content-flow" id="content"></article>
+    <aside class="insight-panel">
+      <p class="panel-title">索引</p>
+      <div class="mini-stats" id="stats"></div>
+      <p class="panel-title">检索结果</p>
+      <div class="result-list" id="searchResults"></div>
+    </aside>
+  </main>
+
+  <button class="backtop" id="backTop" type="button" aria-label="返回顶部">↑</button>
+  <footer class="footer"><span id="footerMeta"></span></footer>
+
+  <script src="../shared/guidebook-data.js"></script>
+  <script src="../shared/app.js"></script>
+  <script src="../shared/v01-v10-apple.js"></script>
+</body>
+</html>
